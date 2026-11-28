@@ -1,0 +1,15 @@
+{
+  "source_capture_sha256": "97d03713bc6ad87af650c0a8f3b9c1cf01259a249013c393a91634244dfe2e23",
+  "source_package_sha256": "692e2f3f8e8955f6902f27e6d43aecfd4483190e01f179f6dd21c95a45514fc2",
+  "scope": "Owner watch input recorded while 2048 was active; no dropped events. Replay preserves event words and order, with idle frame gaps removed.",
+  "events": [
+    {"frame": 99, "raw": "3003b05f", "translated": "3003b05f"},
+    {"frame": 113, "raw": "3106a066", "translated": "3106a066"},
+    {"frame": 121, "raw": "30005073", "translated": "30005073"},
+    {"frame": 149, "raw": "31041073", "translated": "31041073"},
+    {"frame": 156, "raw": "30079061", "translated": "30079061"},
+    {"frame": 173, "raw": "3101206f", "translated": "3101206f"},
+    {"frame": 179, "raw": "3001206f", "translated": "3001206f"},
+    {"frame": 226, "raw": "50000104", "translated": "50000104"}
+  ]
+}

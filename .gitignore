@@ -1,0 +1,32 @@
+/backups/
+/research/
+/.venv/
+__pycache__/
+*.pyc
+
+# Private device inputs and generated packages must stay local, even if moved.
+*.[kK][pP][aA]
+*.[bB][iI][nN]
+*.elf
+*.o
+*.obj
+*.dll
+*.exe
+*.zip
+*.7z
+/build/
+/dist/
+.zig-cache/
+zig-out/
+
+# Local credentials and tooling state.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/.codex/
+/.agents/
+.pytest_cache/
+.DS_Store
+Thumbs.db
